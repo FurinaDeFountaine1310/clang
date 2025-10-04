@@ -476,9 +476,11 @@
   ___interceptor_waitpid;
   ___interceptor_wcrtomb;
   ___interceptor_wcscat;
+  ___interceptor_wcscpy;
   ___interceptor_wcsdup;
   ___interceptor_wcslen;
   ___interceptor_wcsncat;
+  ___interceptor_wcsncpy;
   ___interceptor_wcsnlen;
   ___interceptor_wcsnrtombs;
   ___interceptor_wcsrtombs;
@@ -1461,9 +1463,11 @@
   __interceptor_trampoline_waitpid;
   __interceptor_trampoline_wcrtomb;
   __interceptor_trampoline_wcscat;
+  __interceptor_trampoline_wcscpy;
   __interceptor_trampoline_wcsdup;
   __interceptor_trampoline_wcslen;
   __interceptor_trampoline_wcsncat;
+  __interceptor_trampoline_wcsncpy;
   __interceptor_trampoline_wcsnlen;
   __interceptor_trampoline_wcsnrtombs;
   __interceptor_trampoline_wcsrtombs;
@@ -1527,9 +1531,11 @@
   __interceptor_waitpid;
   __interceptor_wcrtomb;
   __interceptor_wcscat;
+  __interceptor_wcscpy;
   __interceptor_wcsdup;
   __interceptor_wcslen;
   __interceptor_wcsncat;
+  __interceptor_wcsncpy;
   __interceptor_wcsnlen;
   __interceptor_wcsnrtombs;
   __interceptor_wcsrtombs;
@@ -1849,6 +1855,7 @@
   __sanitizer_syscall_post_impl_open;
   __sanitizer_syscall_post_impl_open_by_handle_at;
   __sanitizer_syscall_post_impl_openat;
+  __sanitizer_syscall_post_impl_openat2;
   __sanitizer_syscall_post_impl_pause;
   __sanitizer_syscall_post_impl_pciconfig_iobase;
   __sanitizer_syscall_post_impl_pciconfig_read;
@@ -2177,6 +2184,7 @@
   __sanitizer_syscall_pre_impl_open;
   __sanitizer_syscall_pre_impl_open_by_handle_at;
   __sanitizer_syscall_pre_impl_openat;
+  __sanitizer_syscall_pre_impl_openat2;
   __sanitizer_syscall_pre_impl_pause;
   __sanitizer_syscall_pre_impl_pciconfig_iobase;
   __sanitizer_syscall_pre_impl_pciconfig_read;
@@ -2783,9 +2791,11 @@
   waitpid;
   wcrtomb;
   wcscat;
+  wcscpy;
   wcsdup;
   wcslen;
   wcsncat;
+  wcsncpy;
   wcsnlen;
   wcsnrtombs;
   wcsrtombs;

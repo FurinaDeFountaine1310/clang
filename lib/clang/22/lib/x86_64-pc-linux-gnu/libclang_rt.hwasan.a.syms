@@ -137,6 +137,7 @@
   __sanitizer_cov_trace_switch;
   __sanitizer_dump_coverage;
   __sanitizer_dump_trace_pc_guard_coverage;
+  __sanitizer_finish_switch_fiber;
   __sanitizer_free;
   __sanitizer_free_hook;
   __sanitizer_get_allocated_begin;
@@ -175,6 +176,7 @@
   __sanitizer_set_death_callback;
   __sanitizer_set_report_fd;
   __sanitizer_set_report_path;
+  __sanitizer_start_switch_fiber;
   __sanitizer_symbolize_global;
   __sanitizer_symbolize_pc;
   __sanitizer_syscall_post_impl_accept;
@@ -350,6 +352,7 @@
   __sanitizer_syscall_post_impl_open;
   __sanitizer_syscall_post_impl_open_by_handle_at;
   __sanitizer_syscall_post_impl_openat;
+  __sanitizer_syscall_post_impl_openat2;
   __sanitizer_syscall_post_impl_pause;
   __sanitizer_syscall_post_impl_pciconfig_iobase;
   __sanitizer_syscall_post_impl_pciconfig_read;
@@ -678,6 +681,7 @@
   __sanitizer_syscall_pre_impl_open;
   __sanitizer_syscall_pre_impl_open_by_handle_at;
   __sanitizer_syscall_pre_impl_openat;
+  __sanitizer_syscall_pre_impl_openat2;
   __sanitizer_syscall_pre_impl_pause;
   __sanitizer_syscall_pre_impl_pciconfig_iobase;
   __sanitizer_syscall_pre_impl_pciconfig_read;

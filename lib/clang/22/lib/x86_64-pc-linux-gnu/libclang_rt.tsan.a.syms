@@ -2036,6 +2036,7 @@
   __sanitizer_syscall_post_impl_open;
   __sanitizer_syscall_post_impl_open_by_handle_at;
   __sanitizer_syscall_post_impl_openat;
+  __sanitizer_syscall_post_impl_openat2;
   __sanitizer_syscall_post_impl_pause;
   __sanitizer_syscall_post_impl_pciconfig_iobase;
   __sanitizer_syscall_post_impl_pciconfig_read;
@@ -2364,6 +2365,7 @@
   __sanitizer_syscall_pre_impl_open;
   __sanitizer_syscall_pre_impl_open_by_handle_at;
   __sanitizer_syscall_pre_impl_openat;
+  __sanitizer_syscall_pre_impl_openat2;
   __sanitizer_syscall_pre_impl_pause;
   __sanitizer_syscall_pre_impl_pciconfig_iobase;
   __sanitizer_syscall_pre_impl_pciconfig_read;

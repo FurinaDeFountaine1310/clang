@@ -114,6 +114,8 @@
   ___interceptor_fputs;
   ___interceptor_fread;
   ___interceptor_free;
+  ___interceptor_free_aligned_sized;
+  ___interceptor_free_sized;
   ___interceptor_freopen;
   ___interceptor_freopen64;
   ___interceptor_frexp;
@@ -621,6 +623,8 @@
   __interceptor_fputs;
   __interceptor_fread;
   __interceptor_free;
+  __interceptor_free_aligned_sized;
+  __interceptor_free_sized;
   __interceptor_freopen;
   __interceptor_freopen64;
   __interceptor_frexp;
@@ -1058,6 +1062,8 @@
   __interceptor_trampoline_fputs;
   __interceptor_trampoline_fread;
   __interceptor_trampoline_free;
+  __interceptor_trampoline_free_aligned_sized;
+  __interceptor_trampoline_free_sized;
   __interceptor_trampoline_freopen;
   __interceptor_trampoline_freopen64;
   __interceptor_trampoline_frexp;
@@ -1773,6 +1779,7 @@
   __sanitizer_syscall_post_impl_open;
   __sanitizer_syscall_post_impl_open_by_handle_at;
   __sanitizer_syscall_post_impl_openat;
+  __sanitizer_syscall_post_impl_openat2;
   __sanitizer_syscall_post_impl_pause;
   __sanitizer_syscall_post_impl_pciconfig_iobase;
   __sanitizer_syscall_post_impl_pciconfig_read;
@@ -2101,6 +2108,7 @@
   __sanitizer_syscall_pre_impl_open;
   __sanitizer_syscall_pre_impl_open_by_handle_at;
   __sanitizer_syscall_pre_impl_openat;
+  __sanitizer_syscall_pre_impl_openat2;
   __sanitizer_syscall_pre_impl_pause;
   __sanitizer_syscall_pre_impl_pciconfig_iobase;
   __sanitizer_syscall_pre_impl_pciconfig_read;
@@ -2354,6 +2362,8 @@
   fputs;
   fread;
   free;
+  free_aligned_sized;
+  free_sized;
   freopen;
   freopen64;
   frexp;

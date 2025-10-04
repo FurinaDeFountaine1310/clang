@@ -15,6 +15,7 @@ set(CLANG_EXPORTED_TARGETS "clang-tblgen;clang-resource-headers;clangBasic;clang
 set(CLANG_CMAKE_DIR "${CLANG_INSTALL_PREFIX}/lib/cmake/clang")
 set(CLANG_INCLUDE_DIRS "${CLANG_INSTALL_PREFIX}/include")
 set(CLANG_LINK_CLANG_DYLIB "OFF")
+set(CLANG_DEFAULT_LINKER "")
 
 # Provide all our library targets to users.
 include("${CLANG_CMAKE_DIR}/ClangTargets.cmake")
