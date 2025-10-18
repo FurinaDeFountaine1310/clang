@@ -11,3 +11,6 @@ clang-scan-deps filter=lfs diff=lfs merge=lfs -text
 lld filter=lfs diff=lfs merge=lfs -text
 libclang.so.20.1.8 filter=lfs diff=lfs merge=lfs -text
 libclang-cpp.so.20.1 filter=lfs diff=lfs merge=lfs -text
+llvm-reduce filter=lfs diff=lfs merge=lfs -text
+clang-nvlink-wrapper filter=lfs diff=lfs merge=lfs -text
+libLTO.so.20.1 filter=lfs diff=lfs merge=lfs -text
